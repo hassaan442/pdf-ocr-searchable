@@ -88,4 +88,4 @@ foreach ($pdf in $pdfFiles) {
     Write-Host "Created: $baseName-searchable.pdf" -ForegroundColor Yellow
 }
 
-Write-Host "`nAll PDFs converted successfully ✔️" -ForegroundColor Green
+Write-Host "All PDFs converted successfully" -ForegroundColor Green
