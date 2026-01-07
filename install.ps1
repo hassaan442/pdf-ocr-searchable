@@ -9,8 +9,8 @@ Write-Host "Installing PDF OCR Tool..." -ForegroundColor Cyan
 New-Item -ItemType Directory -Force -Path $BinDir | Out-Null
 
 # URLs (CHANGE USERNAME + REPO)
-$TesseractUrl = "https://github.com/<your-username>/pdf-ocr-searchable/releases/latest/download/tesseract.zip"
-$PopplerUrl   = "https://github.com/<your-username>/pdf-ocr-searchable/releases/latest/download/poppler.zip"
+$TesseractUrl = "https://github.com/hassaan442/pdf-ocr-searchable/releases/latest/download/tesseract.zip"
+$PopplerUrl   = "https://github.com/hassaan442/pdf-ocr-searchable/releases/latest/download/poppler.zip"
 $ScriptUrl    = "https://raw.githubusercontent.com/hassaan442/pdf-ocr-searchable/main/ocr-pdf-folder.ps1"
 
 # Download
